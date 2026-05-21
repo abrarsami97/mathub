@@ -1,0 +1,6 @@
+{
+  "name": "Material Hub",
+  "description": "Premium architectural hardware and high-precision interior materials showroom exhibition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
